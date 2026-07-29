@@ -61,6 +61,7 @@ Industrial automation projects for real-world manufacturing environments.
 
 | Date | Article |
 |------|---------|
+| Jul 2026 | [How to Use Function Block Inheritance (EXTENDS) in TwinCAT/Codesys](https://medium.com/@hristo.iliev.ganchev/how-to-use-function-block-inheritance-extends-in-twincat-28267d634bd4) |
 | Jun 2025 | [How to Implement State Machine Programming in TwinCAT/Codesys](https://medium.com/@hristo.iliev.ganchev/how-to-implement-state-machine-programming-in-twincat-1154983d03d8) |
 | Mar 2024 | [How to round a REAL/LREAL in TwinCAT/Codesys](https://medium.com/@hristo.iliev.ganchev/how-to-round-a-real-lreal-in-twincat-d551172555f3) |
 | Aug 2023 | [How to split a STRING in TwinCAT/Codesys](https://medium.com/@hristo.iliev.ganchev/how-to-split-a-string-in-twincat-77e4b2985dee) |
