@@ -33,7 +33,7 @@ I build full-stack web applications and industrial automation solutions. My work
 
 A development space focused on modern web applications that bridge the gap between clients and development teams.
 
-- **Web Development** — ASP.NET · Blazor · Django · Next.js · RESTful APIs
+- **Web Development** — ASP.NET · Blazor · Java · Django · Next.js · RESTful APIs
 - **Project Management Tools** — Requirements gathering, task tracking, progress monitoring
 - **Client & Developer Portals** — Collaborative platforms for spec review and project communication
 
@@ -63,9 +63,9 @@ Industrial automation projects for real-world manufacturing environments.
 |------|---------|
 | Jul 2026 | [How to Use Function Block Inheritance (EXTENDS) in TwinCAT/Codesys](https://medium.com/@hristo.iliev.ganchev/how-to-use-function-block-inheritance-extends-in-twincat-28267d634bd4) |
 | Jun 2025 | [How to Implement State Machine Programming in TwinCAT/Codesys](https://medium.com/@hristo.iliev.ganchev/how-to-implement-state-machine-programming-in-twincat-1154983d03d8) |
-| Mar 2024 | [How to round a REAL/LREAL in TwinCAT/Codesys](https://medium.com/@hristo.iliev.ganchev/how-to-round-a-real-lreal-in-twincat-d551172555f3) |
+| Mar 2024 | [How to control axis/motor in TwinCAT/Codesys](https://medium.com/@hristo.iliev.ganchev/how-to-control-axis-motor-in-twincat-codesys-d89972621025) |
+| Aug 2023 | [How to round a REAL/LREAL in TwinCAT/Codesys](https://medium.com/@hristo.iliev.ganchev/how-to-round-a-real-lreal-in-twincat-d551172555f3) |
 | Aug 2023 | [How to split a STRING in TwinCAT/Codesys](https://medium.com/@hristo.iliev.ganchev/how-to-split-a-string-in-twincat-77e4b2985dee) |
-| Aug 2023 | [How to control axis/motor in TwinCAT/Codesys](https://medium.com/@hristo.iliev.ganchev/how-to-control-axis-motor-in-twincat-codesys-d89972621025) |
 
 ---
 
@@ -75,8 +75,8 @@ Industrial automation projects for real-world manufacturing environments.
 
 | Year | Project | Client | Stack | Status |
 |------|---------|--------|-------|--------|
-| 2025 | [🧠 Soft Hub Portal](https://github.com/hganchev/hganchev-portfolio/tree/main/Projects/soft-hub-portal) | DHS Hub | .NET 10 · Next.js · TypeScript · AI | 🔄 In Progress |
-| 2025 | [📋 Zona Clima — Work Reports](https://github.com/hganchev/hganchev-portfolio/tree/main/Projects/zona-clima-work-reports) | Zona Clima | .NET 10 · Blazor · Keycloak · PostgreSQL | 🔄 In Progress |
+| 2026 | [🧠 Soft Hub Portal](https://github.com/hganchev/hganchev-portfolio/tree/main/Projects/soft-hub-portal) | DHS Hub | .NET 10 · Next.js · TypeScript · AI | 🔄 In Progress |
+| 2025-6 | [📋 Zona Clima — Work Reports](https://github.com/hganchev/hganchev-portfolio/tree/main/Projects/zona-clima-work-reports) | Zona Clima | .NET 10 · Blazor · Keycloak · PostgreSQL | 🔄 In Progress |
 | 2025 | [🛒 E-Commerce Microservices](https://github.com/hganchev/hganchev-portfolio/tree/main/Projects/e-commerce-microservices) | Portfolio / R&D | .NET · Java · TypeScript | 🔄 In Progress |
 | 2024 | [📦 ERP for SRV](https://github.com/hganchev/hganchev-portfolio/tree/main/Projects/erp-srv) | SRV.bg | Django · React · Elasticsearch | ✅ Completed |
 
