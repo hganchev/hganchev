@@ -20,28 +20,10 @@
 
 I build full-stack web applications and industrial automation solutions. My work spans modern cloud-native backends, AI-powered portals, and PLC/robot programming for manufacturing environments.
 
-- 🔭 Currently building **Soft Hub Portal** (AI client intake) and **Zona Clima** (field work reporting)
-- 🌱 Exploring **Vertical Slice Architecture**, **AI-assisted workflows**, and **.NET 10**
-- ✍️ Writing about **TwinCAT / CODESYS** automation on Medium
-- 💼 Open to freelance and collaboration opportunities
-
+- 🔭 Currently working on Automation Projects (PLC, HMI, Robotics for real-world manufacturing)
 ---
 
 ## 🏢 Organizations
-
-### ➡️ [DHS Soft Hub](https://github.com/DHS-Soft-Hub)
-
-A development space focused on modern web applications that bridge the gap between clients and development teams.
-
-- **Web Development** — ASP.NET · Blazor · Java · Django · Next.js · RESTful APIs
-- **Project Management Tools** — Requirements gathering, task tracking, progress monitoring
-- **Client & Developer Portals** — Collaborative platforms for spec review and project communication
-
-💡 [Ideas & Discussions](https://github.com/orgs/DHS-Soft-Hub/discussions)
-
-> 🤝 *Our mission: bridge the gap between clients and developers through structured, collaborative software delivery.*
-
----
 
 ### ➡️ [Technical Software Solutions](https://github.com/Technical-Software-Solutions)
 
@@ -76,8 +58,8 @@ Industrial automation projects for real-world manufacturing environments.
 | Year | Project | Client | Stack | Status |
 |------|---------|--------|-------|--------|
 | 2026 | [🧠 Soft Hub Portal](https://github.com/hganchev/hganchev-portfolio/tree/main/Projects/soft-hub-portal) | DHS Hub | .NET 10 · Next.js · TypeScript · AI | 🔄 In Progress |
-| 2025-6 | [📋 Zona Clima — Work Reports](https://github.com/hganchev/hganchev-portfolio/tree/main/Projects/zona-clima-work-reports) | Zona Clima | .NET 10 · Blazor · Keycloak · PostgreSQL | 🔄 In Progress |
-| 2025 | [🛒 E-Commerce Microservices](https://github.com/hganchev/hganchev-portfolio/tree/main/Projects/e-commerce-microservices) | Portfolio / R&D | .NET · Java · TypeScript | 🔄 In Progress |
+| 2025-6 | [📋 Zona Clima — Work Reports](https://github.com/hganchev/hganchev-portfolio/tree/main/Projects/zona-clima-work-reports) | Zona Clima | .NET 10 · Blazor · Keycloak · PostgreSQL | 🔄 Postponed |
+| 2025 | [🛒 E-Commerce Microservices](https://github.com/hganchev/hganchev-portfolio/tree/main/Projects/e-commerce-microservices) | Portfolio / R&D | .NET · Java · TypeScript | 🔄 Postponed |
 | 2024 | [📦 ERP for SRV](https://github.com/hganchev/hganchev-portfolio/tree/main/Projects/erp-srv) | SRV.bg | Django · React · Elasticsearch | ✅ Completed |
 
 ---
